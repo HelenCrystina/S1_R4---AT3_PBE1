@@ -12,7 +12,7 @@ async function validaAlunos(nome, notas) {
 
 app.post('/alunos', async (req, res) => {
     try {
-        //await validaAlunos(nome, notas);
+        await validaAlunos(nome, notas);
         const { nome, notas } = req.body;
         let soma = 0;
         for (let index = 0; index < notas.length; index++) {
